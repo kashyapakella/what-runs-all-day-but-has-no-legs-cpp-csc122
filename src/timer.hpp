@@ -1,3 +1,16 @@
 #include <string>
 
-std::string pretty_print();
+class Timer
+{
+
+private:
+    long int startTime = 0;
+    long int endTime = 0;
+    long int returnTime = 0;
+
+public:
+    Timer();
+    void start();
+    void stop();
+    int elapsed();
+};
